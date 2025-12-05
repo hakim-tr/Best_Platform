@@ -1,0 +1,90 @@
+body {
+    background: linear-gradient(135deg, #FFDEE9, #B5FFFC);
+    font-family: 'Comic Sans MS', cursive;
+    color: #444;
+}
+
+/* Navbar enfant */
+.kids-navbar {
+    background-color: #fffba5;
+    border-bottom: 5px solid #ffdf6b;
+}
+
+.kids-logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Badges joueurs */
+.kids-badge {
+    background-color: #58ccff;
+    padding: 8px 14px;
+    border-radius: 20px;
+    color: white;
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+/* Bouton logout */
+.kids-logout {
+    background: #ff6b6b;
+    color: white;
+}
+
+.kids-logout:hover {
+    background: #ff3b3b;
+}
+
+/* Background du contenu */
+.kids-background {
+    padding: 30px;
+}
+
+/* Card enfant */
+.kids-card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 20px;
+    border: 3px dashed #ffb347;
+}
+
+/* Boutons enfants */
+.kids-btn {
+    background-color: #ffb347;
+    color: white;
+    font-size: 20px;
+    border-radius: 10px;
+}
+.kids-btn:hover {
+    background-color: #ff9830;
+}
+
+.kids-answer {
+    background: #fff7d6;
+    border-radius: 12px;
+    padding: 12px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.kids-answer:hover {
+    transform: scale(1.03);
+}
+
+.kids-title {
+    font-size: 35px;
+    font-weight: bold;
+    color: #ff8a00;
+    text-shadow: 2px 2px #ffffff;
+}
+
+/* Animation victoire */
+@keyframes bounce {
+    0% { transform: translateY(0);}
+    50% { transform: translateY(-10px);}
+    100% { transform: translateY(0);}
+}
+.bounce {
+    animation: bounce 1s infinite;
+}
